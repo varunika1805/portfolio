@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Varunika | Learning Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: #fff;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        section {
+            background: #fff;
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        /* Profile */
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #764ba2;
+            margin-bottom: 20px;
+        }
+
+        .profile h2 {
+            margin-bottom: 10px;
+        }
+
+        /* Courses */
+        .courses ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .courses li {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 500;
+            transition: transform 0.3s;
+        }
+
+        .courses li:hover {
+            transform: scale(1.05);
+            background: #e0e0ff;
+        }
+
+        /* Skills */
+        .skills {
+            text-align: center;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-box {
+            background: #764ba2;
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .skill-box:hover {
+            background: #667eea;
+            transform: translateY(-5px);
+        }
+
+        /* GitHub */
+        .github {
+            text-align: center;
+        }
+
+        .github a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 30px;
+            background: #667eea;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .github a:hover {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Learning Portfolio</h1>
+    <p>Future Web Developer 🚀</p>
+</header>
+
+<section class="profile">
+    <img src="photo.jpg" alt="Varunika Photo">
+    <h2>Hello, I'm Varunika 👋</h2>
+    <p>
+        Aspiring web developer passionate about creating clean, responsive, and user-friendly websites while continuously learning modern web technologies.
+    </p>
+</section>
+
+<section class="courses">
+    <h2>📘 Courses Completed</h2>
+    <ul>
+        <li>HTML5 – The Language</li>
+        <li>Networking & Web Technology</li>
+        <li>CSS3 </li>
+        <li>JavaScript</li>
+    </ul>
+</section>
+
+<section class="skills">
+    <h2>🛠 Skills Learned</h2>
+    <div class="skills-container">
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">Java</div>
+        <div class="skill-box">C</div>
+    </div>
+</section>
+
+<section class="github">
+    <h2>💻 My GitHub</h2>
+    <p>Explore my projects and learning journey</p>
+    <a href="https://github.com/varunika1805" target="_blank">Visit My GitHub</a>
+</section>
+
+<footer>
+    <p>© 2025 Varunika | Learning Portfolio</p>
+</footer>
+
+</body>
+</html>
